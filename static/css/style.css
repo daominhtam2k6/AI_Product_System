@@ -1,0 +1,164 @@
+/* ===========================
+   Giao diện chung
+=========================== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 30px;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+h1, h2 {
+    color: #0d6efd;
+    text-align: center;
+}
+/* ===========================
+   Thanh tìm kiếm
+=========================== */
+.search-box {
+    margin: 20px 0;
+    text-align: center;
+}
+.search-box input[type="text"] {
+    width: 350px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.search-box button:hover {
+    background: #0b5ed7;
+}
+/* ===========================
+   Bảng dữ liệu
+=========================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+table th {
+    background: #0d6efd;
+    color: white;
+    padding: 12px;
+}
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+table tr:nth-child(even) {
+    background: #f8f9fa;
+}
+table tr:hover {
+    background: #eef5ff;
+}
+/* ===========================
+   Nút bấm
+=========================== */
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    margin: 2px;
+}
+.btn-add {
+    background: #198754;
+}
+.btn-add:hover {
+    background: #157347;
+}
+.btn-edit {
+    background: #ffc107;
+    color: black;
+}
+.btn-edit:hover {
+    background: #e0a800;
+}
+.btn-delete {
+    background: #dc3545;
+}
+.btn-delete:hover {
+    background: #bb2d3b;
+}
+.btn-save {
+    background: #0d6efd;
+}
+.btn-save:hover {
+    background: #0b5ed7;
+}
+.btn-back {
+    background: #6c757d;
+}
+.btn-back:hover {
+    background: #5c636a;
+}
+/* ===========================
+   Form
+=========================== */
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 600px;
+    margin: 30px auto;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+}
+
+label {
+    font-weight: bold;
+}
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+textarea {
+    resize: vertical;
+}
+/* ===========================
+   Liên kết
+=========================== */
+a {
+    text-decoration: none;
+}
+/* ===========================
+   Responsive
+=========================== */
+@media (max-width: 768px) {
+
+    form {
+        width: 95%;
+    }
+    .search-box input[type="text"] {
+        width: 90%;
+        margin-bottom: 10px;
+    }
+    table {
+        font-size: 14px;
+    }
+}

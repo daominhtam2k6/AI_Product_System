@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý thông tin sản phẩm</title>
+
+    <link rel="stylesheet"
+          href="/static/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>HỆ THỐNG QUẢN LÝ THÔNG TIN SẢN PHẨM</h1>
+
+    <!-- ===========================
+         Thanh tìm kiếm
+    ============================ -->
+
+    <div class="search-box">
+
+        <form method="GET" action="/">
+
+            <input
+                type="text"
+                name="keyword"
+                placeholder="Nhập tên hoặc danh mục sản phẩm..."
+                value="{{ keyword if keyword else '' }}">
+
+            <button type="submit">
+                🔍 Tìm kiếm
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- ===========================
+         Nút thêm sản phẩm
+    ============================ -->
+
+    <p>
+
+        <a href="/add" class="btn btn-add">
+
+            ➕ Thêm sản phẩm
+
+        </a>
+
+    </p>
+
+    <!-- ===========================
+         Danh sách sản phẩm
+    ============================ -->
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>ID</th>
+
+            <th>Tên sản phẩm</th>
+
+            <th>Danh mục</th>
+
+            <th>Hãng</th>
+
+            <th>Giá (VNĐ)</th>
+
+            <th>Bảo hành</th>
+
+            <th>Mô tả</th>
+
+            <th>Thao tác</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        {% if products %}
+
+            {% for p in products %}
+
+            <tr>
+
+                <td>{{ p.id }}</td>
+
+                <td>{{ p.name }}</td>
+
+                <td>{{ p.category }}</td>
+
+                <td>{{ p.brand }}</td>
+
+                <td>{{ "{:,.0f}".format(p.price) }}</td>
+
+                <td>{{ p.warranty }}</td>
+
+                <td>{{ p.description }}</td>
+
+                <td>
+
+                    <a
+                        href="/edit/{{ p.id }}"
+                        class="btn btn-edit">
+
+                        ✏️ Sửa
+
+                    </a>
+
+                    <a
+                        href="/delete/{{ p.id }}"
+                        class="btn btn-delete"
+
+                        onclick="return confirm('Bạn có chắc chắn muốn xóa sản phẩm này?');">
+
+                        🗑 Xóa
+
+                    </a>
+
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+        {% else %}
+
+            <tr>
+
+                <td colspan="8">
+
+                    Không có sản phẩm nào.
+
+                </td>
+
+            </tr>
+
+        {% endif %}
+
+        </tbody>
+
+    </table>
+
+</div>
+
+</body>
+
+</html>

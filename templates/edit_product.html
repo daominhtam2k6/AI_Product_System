@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sửa sản phẩm</title>
+
+    <link rel="stylesheet"
+          href="/static/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>CẬP NHẬT THÔNG TIN SẢN PHẨM</h2>
+
+    <form method="POST">
+
+        <label>Tên sản phẩm</label>
+        <input
+            type="text"
+            name="name"
+            value="{{ product.name }}"
+            required>
+
+        <label>Danh mục</label>
+        <input
+            type="text"
+            name="category"
+            value="{{ product.category }}"
+            required>
+
+        <label>Hãng sản xuất</label>
+        <input
+            type="text"
+            name="brand"
+            value="{{ product.brand }}"
+            required>
+
+        <label>Giá bán</label>
+        <input
+            type="number"
+            name="price"
+            value="{{ product.price }}"
+            required>
+
+        <label>Thời gian bảo hành</label>
+        <input
+            type="text"
+            name="warranty"
+            value="{{ product.warranty }}"
+            required>
+
+        <label>Mô tả sản phẩm</label>
+        <textarea
+            name="description"
+            rows="5">{{ product.description }}</textarea>
+
+        <button type="submit" class="btn btn-save">
+            Cập nhật
+        </button>
+
+        <a href="/" class="btn btn-back">
+            Quay lại
+        </a>
+
+    </form>
+
+</div>
+
+</body>
+</html>

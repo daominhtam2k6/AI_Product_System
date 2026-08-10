@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thêm sản phẩm</title>
+
+    <link rel="stylesheet"
+          href="/static/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>THÊM SẢN PHẨM MỚI</h2>
+
+    <form method="POST">
+
+        <label>Tên sản phẩm</label>
+        <input type="text"
+               name="name"
+               placeholder="Nhập tên sản phẩm"
+               required>
+
+        <label>Danh mục</label>
+        <input type="text"
+               name="category"
+               placeholder="Ví dụ: Laptop"
+               required>
+
+        <label>Hãng sản xuất</label>
+        <input type="text"
+               name="brand"
+               placeholder="Ví dụ: Dell"
+               required>
+
+        <label>Giá bán</label>
+        <input type="number"
+               name="price"
+               placeholder="Nhập giá sản phẩm"
+               required>
+
+        <label>Thời gian bảo hành</label>
+        <input type="text"
+               name="warranty"
+               placeholder="Ví dụ: 24 tháng"
+               required>
+
+        <label>Mô tả sản phẩm</label>
+        <textarea
+            name="description"
+            rows="5"
+            placeholder="Nhập mô tả sản phẩm"></textarea>
+
+        <button type="submit" class="btn btn-save">
+            Lưu sản phẩm
+        </button>
+
+        <a href="/" class="btn btn-back">
+            Quay lại
+        </a>
+
+    </form>
+
+</div>
+
+</body>
+</html>
